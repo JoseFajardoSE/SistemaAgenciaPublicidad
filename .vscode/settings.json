@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\USUARIO\\Desktop\\Trabajo, Universidad\\Programación\\Librerias Java\\itextpdf-5.5.13.3.jar"
+    ]
+}
